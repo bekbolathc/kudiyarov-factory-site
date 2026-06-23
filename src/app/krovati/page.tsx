@@ -51,7 +51,7 @@ export default function KrovatiPage() {
           display: "flex",
           alignItems: "center",
           padding: "6rem 1.5rem 4rem",
-          background: "#0f0f1a",
+          background: "#ffffff",
           position: "relative",
           overflow: "hidden",
         }}
@@ -65,15 +65,15 @@ export default function KrovatiPage() {
             width: "500px",
             height: "500px",
             borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(201,168,76,0.06) 0%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(212,59,50,0.05) 0%, transparent 70%)",
             pointerEvents: "none",
           }}
         />
         <div style={{ maxWidth: "1280px", margin: "0 auto", width: "100%" }}>
-          <nav style={{ fontSize: "13px", color: "#4a4a6a", marginBottom: "2rem" }}>
-            <Link href="/" style={{ color: "#8a92a8", textDecoration: "none" }}>Главная</Link>
+          <nav style={{ fontSize: "13px", color: "#b0b0b0", marginBottom: "2rem" }}>
+            <Link href="/" style={{ color: "#6b6b6b", textDecoration: "none" }}>Главная</Link>
             {" / "}
-            <span style={{ color: "#c9a84c" }}>Кровати</span>
+            <span style={{ color: "#d43b32" }}>Кровати</span>
           </nav>
 
           <h1
@@ -81,7 +81,7 @@ export default function KrovatiPage() {
               fontSize: "clamp(2rem, 5vw, 4rem)",
               fontWeight: 800,
               letterSpacing: "-0.02em",
-              color: "#f0eeea",
+              color: "#1a1a1a",
               marginBottom: "1.25rem",
               lineHeight: 1.1,
             }}
@@ -89,7 +89,7 @@ export default function KrovatiPage() {
             Кровати на заказ в{" "}
             <span
               style={{
-                background: "linear-gradient(135deg, #c9a84c, #e8c56a)",
+                background: "linear-gradient(135deg, #d43b32, #e85a50)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -98,7 +98,7 @@ export default function KrovatiPage() {
               Алматы
             </span>
           </h1>
-          <p style={{ fontSize: "1.1rem", color: "#8a92a8", lineHeight: 1.7, maxWidth: "560px", marginBottom: "2rem" }}>
+          <p style={{ fontSize: "1.1rem", color: "#6b6b6b", lineHeight: 1.7, maxWidth: "560px", marginBottom: "2rem" }}>
             Производим двуспальные кровати с подъёмным механизмом и мягким изголовьем. Любые размеры, ткань на ваш выбор.
           </p>
           <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", alignItems: "center" }}>
@@ -107,8 +107,8 @@ export default function KrovatiPage() {
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                background: "#c9a84c",
-                color: "#0a0a14",
+                background: "#d43b32",
+                color: "#ffffff",
                 padding: "14px 28px",
                 borderRadius: "10px",
                 fontSize: "15px",
@@ -121,8 +121,8 @@ export default function KrovatiPage() {
             <div style={{ display: "flex", gap: "2rem", flexWrap: "wrap" }}>
               {[["от 200 000 KZT", "Стоимость"], ["14–21 день", "Срок"], ["3 года", "Гарантия"]].map(([val, lbl]) => (
                 <div key={lbl}>
-                  <div style={{ fontSize: "1.1rem", fontWeight: 800, color: "#c9a84c" }}>{val}</div>
-                  <div style={{ fontSize: "12px", color: "#8a92a8" }}>{lbl}</div>
+                  <div style={{ fontSize: "1.1rem", fontWeight: 800, color: "#d43b32" }}>{val}</div>
+                  <div style={{ fontSize: "12px", color: "#6b6b6b" }}>{lbl}</div>
                 </div>
               ))}
             </div>
@@ -131,10 +131,10 @@ export default function KrovatiPage() {
       </section>
 
       {/* Types */}
-      <section style={{ padding: "5rem 1.5rem", background: "#1a1a2e" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#f5f5f5" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
-          <p style={{ fontSize: "13px", fontWeight: 700, color: "#c9a84c", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Каталог</p>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.5rem)", fontWeight: 800, color: "#f0eeea", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
+          <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Каталог</p>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.5rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
             Виды кроватей
           </h2>
 
@@ -143,28 +143,28 @@ export default function KrovatiPage() {
               <div
                 key={t.title}
                 style={{
-                  background: "#16213e",
+                  background: "#f0f0f0",
                   borderRadius: "16px",
-                  border: "1px solid #2a2a4a",
+                  border: "1px solid #e0e0e0",
                   padding: "2rem",
                 }}
               >
-                <h3 style={{ fontSize: "1.25rem", fontWeight: 800, color: "#f0eeea", marginBottom: "0.75rem" }}>{t.title}</h3>
-                <p style={{ fontSize: "14px", color: "#8a92a8", lineHeight: 1.6, marginBottom: "1.25rem" }}>{t.desc}</p>
+                <h3 style={{ fontSize: "1.25rem", fontWeight: 800, color: "#1a1a1a", marginBottom: "0.75rem" }}>{t.title}</h3>
+                <p style={{ fontSize: "14px", color: "#6b6b6b", lineHeight: 1.6, marginBottom: "1.25rem" }}>{t.desc}</p>
                 <ul style={{ listStyle: "none", marginBottom: "1.5rem" }}>
                   {t.features.map((f) => (
-                    <li key={f} style={{ fontSize: "13px", color: "#8a92a8", padding: "4px 0", display: "flex", gap: "8px", alignItems: "center" }}>
-                      <span style={{ color: "#c9a84c" }}>✓</span> {f}
+                    <li key={f} style={{ fontSize: "13px", color: "#6b6b6b", padding: "4px 0", display: "flex", gap: "8px", alignItems: "center" }}>
+                      <span style={{ color: "#d43b32" }}>✓</span> {f}
                     </li>
                   ))}
                 </ul>
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <span style={{ fontSize: "1rem", fontWeight: 700, color: "#c9a84c" }}>{t.price}</span>
+                  <span style={{ fontSize: "1rem", fontWeight: 700, color: "#d43b32" }}>{t.price}</span>
                   <a
                     href="https://wa.me/77470930000"
                     target="_blank"
                     rel="noopener noreferrer"
-                    style={{ fontSize: "13px", color: "#c9a84c", textDecoration: "none", fontWeight: 600 }}
+                    style={{ fontSize: "13px", color: "#d43b32", textDecoration: "none", fontWeight: 600 }}
                   >
                     Заказать &rarr;
                   </a>
@@ -176,10 +176,10 @@ export default function KrovatiPage() {
       </section>
 
       {/* Why */}
-      <section style={{ padding: "5rem 1.5rem", background: "#0f0f1a" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#ffffff" }}>
         <div style={{ maxWidth: "900px", margin: "0 auto", textAlign: "center" }}>
-          <p style={{ fontSize: "13px", fontWeight: 700, color: "#c9a84c", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Наши стандарты</p>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.25rem)", fontWeight: 800, color: "#f0eeea", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
+          <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Наши стандарты</p>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.25rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
             Качество, проверенное временем
           </h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1.5rem" }}>
@@ -192,15 +192,15 @@ export default function KrovatiPage() {
               <div
                 key={f.title}
                 style={{
-                  background: "#16213e",
+                  background: "#f0f0f0",
                   borderRadius: "12px",
-                  border: "1px solid #2a2a4a",
+                  border: "1px solid #e0e0e0",
                   padding: "1.5rem",
                 }}
               >
                 <div style={{ fontSize: "2rem", marginBottom: "0.75rem" }}>{f.icon}</div>
-                <div style={{ fontSize: "14px", fontWeight: 700, color: "#f0eeea", marginBottom: "0.4rem" }}>{f.title}</div>
-                <div style={{ fontSize: "13px", color: "#8a92a8", lineHeight: 1.5 }}>{f.desc}</div>
+                <div style={{ fontSize: "14px", fontWeight: 700, color: "#1a1a1a", marginBottom: "0.4rem" }}>{f.title}</div>
+                <div style={{ fontSize: "13px", color: "#6b6b6b", lineHeight: 1.5 }}>{f.desc}</div>
               </div>
             ))}
           </div>
@@ -208,12 +208,12 @@ export default function KrovatiPage() {
       </section>
 
       {/* CTA */}
-      <section style={{ padding: "5rem 1.5rem", background: "#1a1a2e", textAlign: "center" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#f5f5f5", textAlign: "center" }}>
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#f0eeea", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
             Рассчитаем стоимость за 5 минут
           </h2>
-          <p style={{ fontSize: "15px", color: "#8a92a8", lineHeight: 1.7, marginBottom: "2rem" }}>
+          <p style={{ fontSize: "15px", color: "#6b6b6b", lineHeight: 1.7, marginBottom: "2rem" }}>
             Напишите в WhatsApp — уточним размеры, ткань и механизм. Стоимость рассчитаем сразу.
           </p>
           <a
@@ -224,8 +224,8 @@ export default function KrovatiPage() {
               display: "inline-flex",
               alignItems: "center",
               gap: "8px",
-              background: "#c9a84c",
-              color: "#0a0a14",
+              background: "#d43b32",
+              color: "#ffffff",
               padding: "16px 36px",
               borderRadius: "10px",
               fontWeight: 700,

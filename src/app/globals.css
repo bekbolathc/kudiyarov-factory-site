@@ -2,16 +2,16 @@
 
 @layer base {
   :root {
-    --bg: #0f0f1a;
-    --bg-2: #1a1a2e;
-    --panel: #16213e;
-    --gold: #c9a84c;
-    --gold-2: #e8c56a;
-    --off-white: #f0eeea;
-    --muted: #8a92a8;
+    --bg: #ffffff;
+    --bg-2: #f5f5f5;
+    --panel: #f0f0f0;
+    --gold: #d43b32;
+    --gold-2: #e85a50;
+    --off-white: #1a1a1a;
+    --muted: #6b6b6b;
     --red: #e05252;
     --green: #4caf7d;
-    --line: #2a2a4a;
+    --line: #e0e0e0;
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -28,7 +28,7 @@
     overflow-x: hidden;
   }
 
-  ::selection { background: var(--gold); color: #0a0a14; }
+  ::selection { background: var(--gold); color: #fafafa; }
   ::-webkit-scrollbar { width: 5px; }
   ::-webkit-scrollbar-track { background: var(--bg); }
   ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
@@ -42,11 +42,11 @@
   .border-line { border-color: var(--line); }
   .border-gold { border-color: var(--gold); }
   .text-gradient {
-    background: linear-gradient(135deg, #c9a84c, #e8c56a);
+    background: linear-gradient(135deg, #d43b32, #e85a50);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
-  .glow-gold { box-shadow: 0 0 60px rgba(201,168,76,0.12); }
+  .glow-gold { box-shadow: 0 0 60px rgba(212,59,50,0.08); }
   .section-pad { padding-top: 5rem; padding-bottom: 5rem; }
 }

@@ -33,10 +33,10 @@ export default function Nav() {
         zIndex: 50,
         transition: "all 0.3s ease",
         background: scrolled
-          ? "rgba(15,15,26,0.95)"
+          ? "rgba(255,255,255,0.95)"
           : "transparent",
         backdropFilter: scrolled ? "blur(12px)" : "none",
-        borderBottom: scrolled ? "1px solid #2a2a4a" : "none",
+        borderBottom: scrolled ? "1px solid #e0e0e0" : "none",
       }}
     >
       <nav
@@ -57,13 +57,13 @@ export default function Nav() {
               width: "38px",
               height: "38px",
               borderRadius: "50%",
-              border: "2px solid #c9a84c",
+              border: "2px solid #d43b32",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               fontSize: "14px",
               fontWeight: 800,
-              color: "#c9a84c",
+              color: "#d43b32",
               letterSpacing: "-0.5px",
             }}
           >
@@ -73,7 +73,7 @@ export default function Nav() {
             style={{
               fontSize: "16px",
               fontWeight: 700,
-              color: "#f0eeea",
+              color: "#1a1a1a",
               letterSpacing: "0.02em",
             }}
           >
@@ -91,13 +91,13 @@ export default function Nav() {
               style={{
                 fontSize: "14px",
                 fontWeight: 500,
-                color: "#8a92a8",
+                color: "#6b6b6b",
                 textDecoration: "none",
                 transition: "color 0.2s",
                 letterSpacing: "0.02em",
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = "#c9a84c")}
-              onMouseLeave={(e) => (e.currentTarget.style.color = "#8a92a8")}
+              onMouseEnter={(e) => (e.currentTarget.style.color = "#d43b32")}
+              onMouseLeave={(e) => (e.currentTarget.style.color = "#6b6b6b")}
             >
               {l.label}
             </Link>
@@ -107,8 +107,8 @@ export default function Nav() {
             target="_blank"
             rel="noopener noreferrer"
             style={{
-              background: "#c9a84c",
-              color: "#0a0a14",
+              background: "#d43b32",
+              color: "#ffffff",
               padding: "10px 22px",
               borderRadius: "8px",
               fontSize: "14px",
@@ -119,11 +119,11 @@ export default function Nav() {
               whiteSpace: "nowrap",
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.background = "#e8c56a";
+              e.currentTarget.style.background = "#e85a50";
               e.currentTarget.style.transform = "translateY(-1px)";
             }}
             onMouseLeave={(e) => {
-              e.currentTarget.style.background = "#c9a84c";
+              e.currentTarget.style.background = "#d43b32";
               e.currentTarget.style.transform = "translateY(0)";
             }}
           >
@@ -146,9 +146,9 @@ export default function Nav() {
           }}
           aria-label="Меню"
         >
-          <span style={{ display: "block", width: "22px", height: "2px", background: "#f0eeea", transition: "all 0.3s", transform: open ? "rotate(45deg) translate(5px, 5px)" : "none" }} />
-          <span style={{ display: "block", width: "22px", height: "2px", background: "#f0eeea", opacity: open ? 0 : 1, transition: "all 0.3s" }} />
-          <span style={{ display: "block", width: "22px", height: "2px", background: "#f0eeea", transition: "all 0.3s", transform: open ? "rotate(-45deg) translate(5px, -5px)" : "none" }} />
+          <span style={{ display: "block", width: "22px", height: "2px", background: "#1a1a1a", transition: "all 0.3s", transform: open ? "rotate(45deg) translate(5px, 5px)" : "none" }} />
+          <span style={{ display: "block", width: "22px", height: "2px", background: "#1a1a1a", opacity: open ? 0 : 1, transition: "all 0.3s" }} />
+          <span style={{ display: "block", width: "22px", height: "2px", background: "#1a1a1a", transition: "all 0.3s", transform: open ? "rotate(-45deg) translate(5px, -5px)" : "none" }} />
         </button>
       </nav>
 
@@ -156,8 +156,8 @@ export default function Nav() {
       {open && (
         <div
           style={{
-            background: "rgba(15,15,26,0.98)",
-            borderTop: "1px solid #2a2a4a",
+            background: "rgba(255,255,255,0.97)",
+            borderTop: "1px solid #e0e0e0",
             padding: "1rem 1.5rem 1.5rem",
           }}
           className="md:hidden"
@@ -172,9 +172,9 @@ export default function Nav() {
                 padding: "0.75rem 0",
                 fontSize: "16px",
                 fontWeight: 500,
-                color: "#f0eeea",
+                color: "#1a1a1a",
                 textDecoration: "none",
-                borderBottom: "1px solid #2a2a4a",
+                borderBottom: "1px solid #e0e0e0",
               }}
             >
               {l.label}
@@ -188,8 +188,8 @@ export default function Nav() {
             style={{
               display: "block",
               marginTop: "1rem",
-              background: "#c9a84c",
-              color: "#0a0a14",
+              background: "#d43b32",
+              color: "#ffffff",
               padding: "14px 24px",
               borderRadius: "8px",
               fontSize: "15px",

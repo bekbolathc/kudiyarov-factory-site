@@ -29,12 +29,12 @@ export default function PortfolioPage() {
       <WhatsAppButton />
 
       {/* Hero */}
-      <section style={{ padding: "6rem 1.5rem 4rem", background: "#0f0f1a" }}>
+      <section style={{ padding: "6rem 1.5rem 4rem", background: "#ffffff" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
-          <nav style={{ fontSize: "13px", color: "#4a4a6a", marginBottom: "2rem" }}>
-            <Link href="/" style={{ color: "#8a92a8", textDecoration: "none" }}>Главная</Link>
+          <nav style={{ fontSize: "13px", color: "#b0b0b0", marginBottom: "2rem" }}>
+            <Link href="/" style={{ color: "#6b6b6b", textDecoration: "none" }}>Главная</Link>
             {" / "}
-            <span style={{ color: "#c9a84c" }}>Портфолио</span>
+            <span style={{ color: "#d43b32" }}>Портфолио</span>
           </nav>
 
           <h1
@@ -42,14 +42,14 @@ export default function PortfolioPage() {
               fontSize: "clamp(2rem, 5vw, 3.5rem)",
               fontWeight: 800,
               letterSpacing: "-0.02em",
-              color: "#f0eeea",
+              color: "#1a1a1a",
               marginBottom: "1.25rem",
               lineHeight: 1.1,
             }}
           >
             Портфолио работ
           </h1>
-          <p style={{ fontSize: "1.1rem", color: "#8a92a8", lineHeight: 1.7, maxWidth: "540px", marginBottom: "2rem" }}>
+          <p style={{ fontSize: "1.1rem", color: "#6b6b6b", lineHeight: 1.7, maxWidth: "540px", marginBottom: "2rem" }}>
             Выполненные заказы Kudiyarov Factory. Каждый проект — уникальный диван, кровать или матрас, созданный по меркам клиента.
           </p>
 
@@ -64,9 +64,9 @@ export default function PortfolioPage() {
                   fontSize: "13px",
                   fontWeight: 600,
                   cursor: "pointer",
-                  background: cat === "Все" ? "#c9a84c" : "rgba(201,168,76,0.08)",
-                  color: cat === "Все" ? "#0a0a14" : "#8a92a8",
-                  border: cat === "Все" ? "none" : "1px solid #2a2a4a",
+                  background: cat === "Все" ? "#d43b32" : "rgba(212,59,50,0.06)",
+                  color: cat === "Все" ? "#fafafa" : "#6b6b6b",
+                  border: cat === "Все" ? "none" : "1px solid #e0e0e0",
                 }}
               >
                 {cat}
@@ -77,16 +77,16 @@ export default function PortfolioPage() {
       </section>
 
       {/* Projects grid */}
-      <section style={{ padding: "2rem 1.5rem 6rem", background: "#0f0f1a" }}>
+      <section style={{ padding: "2rem 1.5rem 6rem", background: "#ffffff" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))", gap: "1.5rem" }}>
             {projects.map((p) => (
               <div
                 key={p.title}
                 style={{
-                  background: "#16213e",
+                  background: "#f0f0f0",
                   borderRadius: "16px",
-                  border: "1px solid #2a2a4a",
+                  border: "1px solid #e0e0e0",
                   overflow: "hidden",
                 }}
               >
@@ -94,12 +94,12 @@ export default function PortfolioPage() {
                 <div
                   style={{
                     height: "220px",
-                    background: "linear-gradient(135deg, #1a1a2e, #16213e)",
+                    background: "linear-gradient(135deg, #f5f5f5, #f0f0f0)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
                     fontSize: "4rem",
-                    borderBottom: "1px solid #2a2a4a",
+                    borderBottom: "1px solid #e0e0e0",
                   }}
                 >
                   {p.category === "Диваны" ? "🛋️" : p.category === "Кровати" ? "🛏️" : "💤"}
@@ -110,9 +110,9 @@ export default function PortfolioPage() {
                       display: "inline-flex",
                       fontSize: "11px",
                       fontWeight: 700,
-                      color: "#c9a84c",
-                      background: "rgba(201,168,76,0.08)",
-                      border: "1px solid rgba(201,168,76,0.2)",
+                      color: "#d43b32",
+                      background: "rgba(212,59,50,0.06)",
+                      border: "1px solid rgba(212,59,50,0.15)",
                       borderRadius: "100px",
                       padding: "3px 10px",
                       marginBottom: "0.75rem",
@@ -120,15 +120,15 @@ export default function PortfolioPage() {
                   >
                     {p.category}
                   </div>
-                  <h3 style={{ fontSize: "15px", fontWeight: 700, color: "#f0eeea", marginBottom: "0.5rem" }}>{p.title}</h3>
-                  <p style={{ fontSize: "13px", color: "#8a92a8", lineHeight: 1.6, marginBottom: "1rem" }}>{p.desc}</p>
+                  <h3 style={{ fontSize: "15px", fontWeight: 700, color: "#1a1a1a", marginBottom: "0.5rem" }}>{p.title}</h3>
+                  <p style={{ fontSize: "13px", color: "#6b6b6b", lineHeight: 1.6, marginBottom: "1rem" }}>{p.desc}</p>
                   <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                    <span style={{ fontSize: "13px", fontWeight: 700, color: "#c9a84c" }}>{p.price}</span>
+                    <span style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32" }}>{p.price}</span>
                     <a
                       href="https://wa.me/77470930000"
                       target="_blank"
                       rel="noopener noreferrer"
-                      style={{ fontSize: "12px", color: "#c9a84c", textDecoration: "none", fontWeight: 600 }}
+                      style={{ fontSize: "12px", color: "#d43b32", textDecoration: "none", fontWeight: 600 }}
                     >
                       Хочу такое &rarr;
                     </a>
@@ -142,17 +142,17 @@ export default function PortfolioPage() {
           <div
             style={{
               marginTop: "3rem",
-              background: "#16213e",
+              background: "#f0f0f0",
               borderRadius: "16px",
-              border: "1px solid rgba(201,168,76,0.2)",
+              border: "1px solid rgba(212,59,50,0.15)",
               padding: "2rem",
               textAlign: "center",
             }}
           >
-            <p style={{ fontSize: "16px", color: "#f0eeea", marginBottom: "0.5rem", fontWeight: 700 }}>
+            <p style={{ fontSize: "16px", color: "#1a1a1a", marginBottom: "0.5rem", fontWeight: 700 }}>
               Смотрите больше работ в Instagram
             </p>
-            <p style={{ fontSize: "14px", color: "#8a92a8", marginBottom: "1.5rem" }}>
+            <p style={{ fontSize: "14px", color: "#6b6b6b", marginBottom: "1.5rem" }}>
               28 800+ подписчиков, 306 публикаций с готовыми работами
             </p>
             <a
@@ -163,8 +163,8 @@ export default function PortfolioPage() {
                 display: "inline-flex",
                 alignItems: "center",
                 gap: "8px",
-                border: "1px solid #c9a84c",
-                color: "#c9a84c",
+                border: "1px solid #d43b32",
+                color: "#d43b32",
                 padding: "12px 24px",
                 borderRadius: "8px",
                 fontWeight: 600,
@@ -179,12 +179,12 @@ export default function PortfolioPage() {
       </section>
 
       {/* CTA */}
-      <section style={{ padding: "5rem 1.5rem", background: "#1a1a2e", textAlign: "center" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#f5f5f5", textAlign: "center" }}>
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#f0eeea", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
             Закажите свой проект
           </h2>
-          <p style={{ fontSize: "15px", color: "#8a92a8", lineHeight: 1.7, marginBottom: "2rem" }}>
+          <p style={{ fontSize: "15px", color: "#6b6b6b", lineHeight: 1.7, marginBottom: "2rem" }}>
             Понравилась работа? Опишите свой проект в WhatsApp — реализуем по вашим меркам.
           </p>
           <a
@@ -195,8 +195,8 @@ export default function PortfolioPage() {
               display: "inline-flex",
               alignItems: "center",
               gap: "8px",
-              background: "#c9a84c",
-              color: "#0a0a14",
+              background: "#d43b32",
+              color: "#ffffff",
               padding: "16px 36px",
               borderRadius: "10px",
               fontWeight: 700,

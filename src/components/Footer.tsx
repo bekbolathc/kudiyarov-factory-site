@@ -5,8 +5,8 @@ export default function Footer() {
   return (
     <footer
       style={{
-        background: "#0a0a14",
-        borderTop: "1px solid #2a2a4a",
+        background: "#f5f5f5",
+        borderTop: "1px solid #e0e0e0",
         padding: "4rem 1.5rem 2rem",
         marginTop: "auto",
       }}
@@ -28,20 +28,20 @@ export default function Footer() {
                   width: "36px",
                   height: "36px",
                   borderRadius: "50%",
-                  border: "2px solid #c9a84c",
+                  border: "2px solid #d43b32",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
                   fontSize: "13px",
                   fontWeight: 800,
-                  color: "#c9a84c",
+                  color: "#d43b32",
                 }}
               >
                 KF
               </div>
-              <span style={{ fontSize: "15px", fontWeight: 700, color: "#f0eeea" }}>KUDIYAROV FACTORY</span>
+              <span style={{ fontSize: "15px", fontWeight: 700, color: "#1a1a1a" }}>KUDIYAROV FACTORY</span>
             </div>
-            <p style={{ fontSize: "14px", color: "#8a92a8", lineHeight: 1.7, maxWidth: "240px" }}>
+            <p style={{ fontSize: "14px", color: "#6b6b6b", lineHeight: 1.7, maxWidth: "240px" }}>
               Производим диваны, кровати и матрасы под заказ в Алматы. Собственный цех.
             </p>
             <div style={{ display: "flex", gap: "12px", marginTop: "1.25rem" }}>
@@ -53,11 +53,11 @@ export default function Footer() {
                   width: "36px",
                   height: "36px",
                   borderRadius: "8px",
-                  border: "1px solid #2a2a4a",
+                  border: "1px solid #e0e0e0",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  color: "#8a92a8",
+                  color: "#6b6b6b",
                   textDecoration: "none",
                   fontSize: "16px",
                   transition: "all 0.2s",
@@ -74,11 +74,11 @@ export default function Footer() {
                   width: "36px",
                   height: "36px",
                   borderRadius: "8px",
-                  border: "1px solid #2a2a4a",
+                  border: "1px solid #e0e0e0",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  color: "#8a92a8",
+                  color: "#6b6b6b",
                   textDecoration: "none",
                   fontSize: "16px",
                   transition: "all 0.2s",
@@ -92,7 +92,7 @@ export default function Footer() {
 
           {/* Каталог */}
           <div>
-            <h3 style={{ fontSize: "13px", fontWeight: 700, color: "#c9a84c", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
+            <h3 style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
               Каталог
             </h3>
             {[
@@ -108,7 +108,7 @@ export default function Footer() {
                 style={{
                   display: "block",
                   fontSize: "14px",
-                  color: "#8a92a8",
+                  color: "#6b6b6b",
                   textDecoration: "none",
                   marginBottom: "0.5rem",
                   transition: "color 0.2s",
@@ -121,7 +121,7 @@ export default function Footer() {
 
           {/* Компания */}
           <div>
-            <h3 style={{ fontSize: "13px", fontWeight: 700, color: "#c9a84c", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
+            <h3 style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
               Компания
             </h3>
             {[
@@ -137,7 +137,7 @@ export default function Footer() {
                 style={{
                   display: "block",
                   fontSize: "14px",
-                  color: "#8a92a8",
+                  color: "#6b6b6b",
                   textDecoration: "none",
                   marginBottom: "0.5rem",
                   transition: "color 0.2s",
@@ -150,14 +150,14 @@ export default function Footer() {
 
           {/* Контакты */}
           <div>
-            <h3 style={{ fontSize: "13px", fontWeight: 700, color: "#c9a84c", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
+            <h3 style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
               Контакты
             </h3>
-            <p style={{ fontSize: "14px", color: "#8a92a8", marginBottom: "0.5rem" }}>
+            <p style={{ fontSize: "14px", color: "#6b6b6b", marginBottom: "0.5rem" }}>
               просп. Абая, 165/2, блок 12
             </p>
-            <p style={{ fontSize: "14px", color: "#8a92a8", marginBottom: "0.5rem" }}>ЖК O'NER, 1 этаж, Алматы</p>
-            <p style={{ fontSize: "14px", color: "#8a92a8", marginBottom: "0.5rem" }}>Пн–Вс: 10:00–20:00</p>
+            <p style={{ fontSize: "14px", color: "#6b6b6b", marginBottom: "0.5rem" }}>ЖК O'NER, 1 этаж, Алматы</p>
+            <p style={{ fontSize: "14px", color: "#6b6b6b", marginBottom: "0.5rem" }}>Пн–Вс: 10:00–20:00</p>
             <a
               href="https://wa.me/77470930000"
               target="_blank"
@@ -167,8 +167,8 @@ export default function Footer() {
                 alignItems: "center",
                 gap: "6px",
                 marginTop: "0.75rem",
-                background: "#c9a84c",
-                color: "#0a0a14",
+                background: "#d43b32",
+                color: "#ffffff",
                 padding: "10px 18px",
                 borderRadius: "8px",
                 fontSize: "13px",
@@ -184,7 +184,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div
           style={{
-            borderTop: "1px solid #2a2a4a",
+            borderTop: "1px solid #e0e0e0",
             paddingTop: "1.5rem",
             display: "flex",
             flexDirection: "column",
@@ -194,11 +194,11 @@ export default function Footer() {
           }}
         >
           <div style={{ display: "flex", gap: "0.5rem", alignItems: "center" }}>
-            <span style={{ fontSize: "13px", color: "#8a92a8" }}>⭐ 4.8/5</span>
-            <span style={{ fontSize: "13px", color: "#4a4a6a" }}>·</span>
-            <span style={{ fontSize: "13px", color: "#8a92a8" }}>109 оценок на 2GIS</span>
+            <span style={{ fontSize: "13px", color: "#6b6b6b" }}>⭐ 4.8/5</span>
+            <span style={{ fontSize: "13px", color: "#b0b0b0" }}>·</span>
+            <span style={{ fontSize: "13px", color: "#6b6b6b" }}>109 оценок на 2GIS</span>
           </div>
-          <p style={{ fontSize: "12px", color: "#4a4a6a" }}>
+          <p style={{ fontSize: "12px", color: "#b0b0b0" }}>
             © {year} Kudiyarov Factory. Производство мебели на заказ, Алматы, Казахстан.
           </p>
         </div>
