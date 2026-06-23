@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --bg: #0f0f1a;
+    --bg-2: #1a1a2e;
+    --panel: #16213e;
+    --gold: #c9a84c;
+    --gold-2: #e8c56a;
+    --off-white: #f0eeea;
+    --muted: #8a92a8;
+    --red: #e05252;
+    --green: #4caf7d;
+    --line: #2a2a4a;
   }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--off-white);
+    font-family: system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::selection { background: var(--gold); color: #0a0a14; }
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer utilities {
+  .text-gold { color: var(--gold); }
+  .text-muted { color: var(--muted); }
+  .bg-panel { background-color: var(--panel); }
+  .bg-bg2 { background-color: var(--bg-2); }
+  .border-line { border-color: var(--line); }
+  .border-gold { border-color: var(--gold); }
+  .text-gradient {
+    background: linear-gradient(135deg, #c9a84c, #e8c56a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .glow-gold { box-shadow: 0 0 60px rgba(201,168,76,0.12); }
+  .section-pad { padding-top: 5rem; padding-bottom: 5rem; }
 }
