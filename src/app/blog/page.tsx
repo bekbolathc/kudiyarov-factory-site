@@ -63,7 +63,7 @@ const posts = [
 ];
 
 const categoryColors: Record<string, string> = {
-  "Диваны": "#d43b32",
+  "Диваны": "#b5724a",
   "Кровати": "#4a9fd4",
   "Матрасы": "#4caf7d",
   "Материалы": "#9b7de8",
@@ -77,12 +77,12 @@ export default function BlogPage() {
       <WhatsAppButton />
 
       {/* Hero */}
-      <section style={{ padding: "6rem 1.5rem 4rem", background: "#ffffff" }}>
+      <section style={{ padding: "6rem 1.5rem 4rem", background: "#faf8f5" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
-          <nav style={{ fontSize: "13px", color: "#b0b0b0", marginBottom: "2rem" }}>
-            <Link href="/" style={{ color: "#6b6b6b", textDecoration: "none" }}>Главная</Link>
+          <nav style={{ fontSize: "13px", color: "#a09890", marginBottom: "2rem" }}>
+            <Link href="/" style={{ color: "#7a7068", textDecoration: "none" }}>Главная</Link>
             {" / "}
-            <span style={{ color: "#d43b32" }}>Блог</span>
+            <span style={{ color: "#b5724a" }}>Блог</span>
           </nav>
 
           <h1
@@ -90,30 +90,30 @@ export default function BlogPage() {
               fontSize: "clamp(2rem, 5vw, 3.5rem)",
               fontWeight: 800,
               letterSpacing: "-0.02em",
-              color: "#1a1a1a",
+              color: "#1c1917",
               marginBottom: "1.25rem",
               lineHeight: 1.1,
             }}
           >
             Блог о мебели
           </h1>
-          <p style={{ fontSize: "1.1rem", color: "#6b6b6b", lineHeight: 1.7, maxWidth: "500px" }}>
+          <p style={{ fontSize: "1.1rem", color: "#7a7068", lineHeight: 1.7, maxWidth: "500px" }}>
             Полезные советы по выбору, уходу и оформлению интерьера от производителя мебели в Алматы.
           </p>
         </div>
       </section>
 
       {/* Posts */}
-      <section style={{ padding: "2rem 1.5rem 6rem", background: "#ffffff" }}>
+      <section style={{ padding: "2rem 1.5rem 6rem", background: "#faf8f5" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(340px, 1fr))", gap: "1.5rem" }}>
             {posts.map((post) => (
               <article
                 key={post.slug}
                 style={{
-                  background: "#f0f0f0",
+                  background: "#e8e2d9",
                   borderRadius: "16px",
-                  border: "1px solid #e0e0e0",
+                  border: "1px solid #d4cec5",
                   padding: "1.75rem",
                   display: "flex",
                   flexDirection: "column",
@@ -126,24 +126,24 @@ export default function BlogPage() {
                       display: "inline-flex",
                       fontSize: "11px",
                       fontWeight: 700,
-                      color: categoryColors[post.category] ?? "#d43b32",
-                      background: `${categoryColors[post.category] ?? "#d43b32"}15`,
-                      border: `1px solid ${categoryColors[post.category] ?? "#d43b32"}30`,
+                      color: categoryColors[post.category] ?? "#b5724a",
+                      background: `${categoryColors[post.category] ?? "#b5724a"}15`,
+                      border: `1px solid ${categoryColors[post.category] ?? "#b5724a"}30`,
                       borderRadius: "100px",
                       padding: "3px 10px",
                     }}
                   >
                     {post.category}
                   </div>
-                  <span style={{ fontSize: "12px", color: "#b0b0b0" }}>{post.readTime} чтения</span>
+                  <span style={{ fontSize: "12px", color: "#a09890" }}>{post.readTime} чтения</span>
                 </div>
 
-                <h2 style={{ fontSize: "16px", fontWeight: 700, color: "#1a1a1a", lineHeight: 1.5 }}>{post.title}</h2>
-                <p style={{ fontSize: "13px", color: "#6b6b6b", lineHeight: 1.7, flex: 1 }}>{post.excerpt}</p>
+                <h2 style={{ fontSize: "16px", fontWeight: 700, color: "#1c1917", lineHeight: 1.5 }}>{post.title}</h2>
+                <p style={{ fontSize: "13px", color: "#7a7068", lineHeight: 1.7, flex: 1 }}>{post.excerpt}</p>
 
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: "auto" }}>
-                  <span style={{ fontSize: "12px", color: "#b0b0b0" }}>{post.date}</span>
-                  <span style={{ fontSize: "13px", color: "#d43b32", fontWeight: 600 }}>Читать &rarr;</span>
+                  <span style={{ fontSize: "12px", color: "#a09890" }}>{post.date}</span>
+                  <span style={{ fontSize: "13px", color: "#b5724a", fontWeight: 600 }}>Читать &rarr;</span>
                 </div>
               </article>
             ))}
@@ -152,12 +152,12 @@ export default function BlogPage() {
       </section>
 
       {/* CTA */}
-      <section style={{ padding: "5rem 1.5rem", background: "#f5f5f5", textAlign: "center" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#f0ebe3", textAlign: "center" }}>
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#1c1917", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
             Остались вопросы?
           </h2>
-          <p style={{ fontSize: "15px", color: "#6b6b6b", lineHeight: 1.7, marginBottom: "2rem" }}>
+          <p style={{ fontSize: "15px", color: "#7a7068", lineHeight: 1.7, marginBottom: "2rem" }}>
             Наши мастера бесплатно проконсультируют по выбору мебели в WhatsApp.
           </p>
           <a
@@ -168,8 +168,8 @@ export default function BlogPage() {
               display: "inline-flex",
               alignItems: "center",
               gap: "8px",
-              background: "#d43b32",
-              color: "#ffffff",
+              background: "#b5724a",
+              color: "#faf8f5",
               padding: "16px 36px",
               borderRadius: "10px",
               fontWeight: 700,

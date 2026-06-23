@@ -60,7 +60,7 @@ export default function DivanPage() {
           display: "flex",
           alignItems: "center",
           padding: "6rem 1.5rem 4rem",
-          background: "#ffffff",
+          background: "#faf8f5",
           position: "relative",
           overflow: "hidden",
         }}
@@ -74,15 +74,15 @@ export default function DivanPage() {
             width: "500px",
             height: "500px",
             borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(212,59,50,0.05) 0%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(181,114,74,0.05) 0%, transparent 70%)",
             pointerEvents: "none",
           }}
         />
         <div style={{ maxWidth: "1280px", margin: "0 auto", width: "100%" }}>
-          <nav style={{ fontSize: "13px", color: "#b0b0b0", marginBottom: "2rem" }}>
-            <Link href="/" style={{ color: "#6b6b6b", textDecoration: "none" }}>Главная</Link>
+          <nav style={{ fontSize: "13px", color: "#a09890", marginBottom: "2rem" }}>
+            <Link href="/" style={{ color: "#7a7068", textDecoration: "none" }}>Главная</Link>
             {" / "}
-            <span style={{ color: "#d43b32" }}>Диваны</span>
+            <span style={{ color: "#b5724a" }}>Диваны</span>
           </nav>
 
           <div
@@ -90,14 +90,14 @@ export default function DivanPage() {
               display: "inline-flex",
               alignItems: "center",
               gap: "8px",
-              background: "rgba(212,59,50,0.08)",
-              border: "1px solid rgba(212,59,50,0.3)",
+              background: "rgba(181,114,74,0.07)",
+              border: "1px solid rgba(181,114,74,0.25)",
               borderRadius: "100px",
               padding: "6px 16px",
               marginBottom: "1.5rem",
             }}
           >
-            <span style={{ fontSize: "13px", fontWeight: 600, color: "#d43b32" }}>Производство · Алматы</span>
+            <span style={{ fontSize: "13px", fontWeight: 600, color: "#b5724a" }}>Производство · Алматы</span>
           </div>
 
           <h1
@@ -105,7 +105,7 @@ export default function DivanPage() {
               fontSize: "clamp(2rem, 5vw, 4rem)",
               fontWeight: 800,
               letterSpacing: "-0.02em",
-              color: "#1a1a1a",
+              color: "#1c1917",
               marginBottom: "1.25rem",
               lineHeight: 1.1,
             }}
@@ -113,7 +113,7 @@ export default function DivanPage() {
             Диваны на заказ в{" "}
             <span
               style={{
-                background: "linear-gradient(135deg, #d43b32, #e85a50)",
+                background: "linear-gradient(135deg, #b5724a, #c9865f)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -122,7 +122,7 @@ export default function DivanPage() {
               Алматы
             </span>
           </h1>
-          <p style={{ fontSize: "1.1rem", color: "#6b6b6b", lineHeight: 1.7, maxWidth: "560px", marginBottom: "2rem" }}>
+          <p style={{ fontSize: "1.1rem", color: "#7a7068", lineHeight: 1.7, maxWidth: "560px", marginBottom: "2rem" }}>
             Изготавливаем угловые, прямые и модульные диваны по вашим размерам и эскизу. Собственный цех — никаких посредников.
           </p>
           <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
@@ -131,8 +131,8 @@ export default function DivanPage() {
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                background: "#d43b32",
-                color: "#ffffff",
+                background: "#b5724a",
+                color: "#faf8f5",
                 padding: "14px 28px",
                 borderRadius: "10px",
                 fontSize: "15px",
@@ -145,8 +145,8 @@ export default function DivanPage() {
             <div style={{ display: "flex", gap: "2rem", alignItems: "center", flexWrap: "wrap" }}>
               {[["от 250 000 KZT", "Стоимость"], ["14–21 день", "Срок"], ["3 года", "Гарантия"]].map(([val, lbl]) => (
                 <div key={lbl}>
-                  <div style={{ fontSize: "1.1rem", fontWeight: 800, color: "#d43b32" }}>{val}</div>
-                  <div style={{ fontSize: "12px", color: "#6b6b6b" }}>{lbl}</div>
+                  <div style={{ fontSize: "1.1rem", fontWeight: 800, color: "#b5724a" }}>{val}</div>
+                  <div style={{ fontSize: "12px", color: "#7a7068" }}>{lbl}</div>
                 </div>
               ))}
             </div>
@@ -155,10 +155,10 @@ export default function DivanPage() {
       </section>
 
       {/* Types */}
-      <section style={{ padding: "5rem 1.5rem", background: "#f5f5f5" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#f0ebe3" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
-          <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Каталог</p>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.5rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
+          <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Каталог</p>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.5rem)", fontWeight: 800, color: "#1c1917", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
             Виды диванов
           </h2>
 
@@ -167,28 +167,28 @@ export default function DivanPage() {
               <div
                 key={t.title}
                 style={{
-                  background: "#f0f0f0",
+                  background: "#e8e2d9",
                   borderRadius: "16px",
-                  border: "1px solid #e0e0e0",
+                  border: "1px solid #d4cec5",
                   padding: "2rem",
                 }}
               >
-                <h3 style={{ fontSize: "1.25rem", fontWeight: 800, color: "#1a1a1a", marginBottom: "0.75rem" }}>{t.title}</h3>
-                <p style={{ fontSize: "14px", color: "#6b6b6b", lineHeight: 1.6, marginBottom: "1.25rem" }}>{t.desc}</p>
+                <h3 style={{ fontSize: "1.25rem", fontWeight: 800, color: "#1c1917", marginBottom: "0.75rem" }}>{t.title}</h3>
+                <p style={{ fontSize: "14px", color: "#7a7068", lineHeight: 1.6, marginBottom: "1.25rem" }}>{t.desc}</p>
                 <ul style={{ listStyle: "none", marginBottom: "1.5rem" }}>
                   {t.features.map((f) => (
-                    <li key={f} style={{ fontSize: "13px", color: "#6b6b6b", padding: "4px 0", display: "flex", gap: "8px", alignItems: "center" }}>
-                      <span style={{ color: "#d43b32" }}>✓</span> {f}
+                    <li key={f} style={{ fontSize: "13px", color: "#7a7068", padding: "4px 0", display: "flex", gap: "8px", alignItems: "center" }}>
+                      <span style={{ color: "#b5724a" }}>✓</span> {f}
                     </li>
                   ))}
                 </ul>
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <span style={{ fontSize: "1rem", fontWeight: 700, color: "#d43b32" }}>{t.price}</span>
+                  <span style={{ fontSize: "1rem", fontWeight: 700, color: "#b5724a" }}>{t.price}</span>
                   <a
                     href="https://wa.me/77470930000"
                     target="_blank"
                     rel="noopener noreferrer"
-                    style={{ fontSize: "13px", color: "#d43b32", textDecoration: "none", fontWeight: 600 }}
+                    style={{ fontSize: "13px", color: "#b5724a", textDecoration: "none", fontWeight: 600 }}
                   >
                     Заказать &rarr;
                   </a>
@@ -200,10 +200,10 @@ export default function DivanPage() {
       </section>
 
       {/* Fabrics */}
-      <section style={{ padding: "5rem 1.5rem", background: "#ffffff" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#faf8f5" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
-          <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Материалы</p>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.5rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
+          <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Материалы</p>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.5rem)", fontWeight: 800, color: "#1c1917", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
             Ткани и обивка
           </h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))", gap: "1rem" }}>
@@ -211,14 +211,14 @@ export default function DivanPage() {
               <div
                 key={fab.name}
                 style={{
-                  background: "#f0f0f0",
+                  background: "#e8e2d9",
                   borderRadius: "12px",
-                  border: "1px solid #e0e0e0",
+                  border: "1px solid #d4cec5",
                   padding: "1.25rem",
                 }}
               >
-                <div style={{ fontSize: "14px", fontWeight: 700, color: "#1a1a1a", marginBottom: "0.4rem" }}>{fab.name}</div>
-                <div style={{ fontSize: "12px", color: "#6b6b6b", lineHeight: 1.5 }}>{fab.desc}</div>
+                <div style={{ fontSize: "14px", fontWeight: 700, color: "#1c1917", marginBottom: "0.4rem" }}>{fab.name}</div>
+                <div style={{ fontSize: "12px", color: "#7a7068", lineHeight: 1.5 }}>{fab.desc}</div>
               </div>
             ))}
           </div>
@@ -226,12 +226,12 @@ export default function DivanPage() {
       </section>
 
       {/* CTA */}
-      <section style={{ padding: "5rem 1.5rem", background: "#f5f5f5", textAlign: "center" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#f0ebe3", textAlign: "center" }}>
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#1c1917", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
             Нашли подходящий вариант?
           </h2>
-          <p style={{ fontSize: "15px", color: "#6b6b6b", lineHeight: 1.7, marginBottom: "2rem" }}>
+          <p style={{ fontSize: "15px", color: "#7a7068", lineHeight: 1.7, marginBottom: "2rem" }}>
             Напишите в WhatsApp — рассчитаем стоимость вашего дивана и согласуем детали за 5 минут.
           </p>
           <a
@@ -242,8 +242,8 @@ export default function DivanPage() {
               display: "inline-flex",
               alignItems: "center",
               gap: "8px",
-              background: "#d43b32",
-              color: "#ffffff",
+              background: "#b5724a",
+              color: "#faf8f5",
               padding: "16px 36px",
               borderRadius: "10px",
               fontWeight: 700,

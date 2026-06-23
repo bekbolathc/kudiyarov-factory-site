@@ -64,7 +64,7 @@ export default function TsehPage() {
           display: "flex",
           alignItems: "center",
           padding: "6rem 1.5rem 4rem",
-          background: "#ffffff",
+          background: "#faf8f5",
           position: "relative",
           overflow: "hidden",
         }}
@@ -78,15 +78,15 @@ export default function TsehPage() {
             width: "500px",
             height: "500px",
             borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(212,59,50,0.05) 0%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(181,114,74,0.05) 0%, transparent 70%)",
             pointerEvents: "none",
           }}
         />
         <div style={{ maxWidth: "1280px", margin: "0 auto", width: "100%" }}>
-          <nav style={{ fontSize: "13px", color: "#b0b0b0", marginBottom: "2rem" }}>
-            <Link href="/" style={{ color: "#6b6b6b", textDecoration: "none" }}>Главная</Link>
+          <nav style={{ fontSize: "13px", color: "#a09890", marginBottom: "2rem" }}>
+            <Link href="/" style={{ color: "#7a7068", textDecoration: "none" }}>Главная</Link>
             {" / "}
-            <span style={{ color: "#d43b32" }}>Наш цех</span>
+            <span style={{ color: "#b5724a" }}>Наш цех</span>
           </nav>
 
           <div
@@ -94,14 +94,14 @@ export default function TsehPage() {
               display: "inline-flex",
               alignItems: "center",
               gap: "8px",
-              background: "rgba(212,59,50,0.08)",
-              border: "1px solid rgba(212,59,50,0.3)",
+              background: "rgba(181,114,74,0.07)",
+              border: "1px solid rgba(181,114,74,0.25)",
               borderRadius: "100px",
               padding: "6px 16px",
               marginBottom: "1.5rem",
             }}
           >
-            <span style={{ fontSize: "13px", fontWeight: 600, color: "#d43b32" }}>Собственное производство · Алматы</span>
+            <span style={{ fontSize: "13px", fontWeight: 600, color: "#b5724a" }}>Собственное производство · Алматы</span>
           </div>
 
           <h1
@@ -109,7 +109,7 @@ export default function TsehPage() {
               fontSize: "clamp(2rem, 5vw, 4rem)",
               fontWeight: 800,
               letterSpacing: "-0.02em",
-              color: "#1a1a1a",
+              color: "#1c1917",
               marginBottom: "1.25rem",
               lineHeight: 1.1,
             }}
@@ -117,7 +117,7 @@ export default function TsehPage() {
             Наш{" "}
             <span
               style={{
-                background: "linear-gradient(135deg, #d43b32, #e85a50)",
+                background: "linear-gradient(135deg, #b5724a, #c9865f)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -126,7 +126,7 @@ export default function TsehPage() {
               цех
             </span>
           </h1>
-          <p style={{ fontSize: "1.1rem", color: "#6b6b6b", lineHeight: 1.7, maxWidth: "580px", marginBottom: "2rem" }}>
+          <p style={{ fontSize: "1.1rem", color: "#7a7068", lineHeight: 1.7, maxWidth: "580px", marginBottom: "2rem" }}>
             Мы производим мебель сами, в собственном цехе в Алматы. Это означает полный контроль качества на каждом этапе — от раскроя до упаковки.
           </p>
           <a
@@ -134,8 +134,8 @@ export default function TsehPage() {
             target="_blank"
             rel="noopener noreferrer"
             style={{
-              background: "#d43b32",
-              color: "#ffffff",
+              background: "#b5724a",
+              color: "#faf8f5",
               padding: "14px 28px",
               borderRadius: "10px",
               fontSize: "15px",
@@ -149,10 +149,10 @@ export default function TsehPage() {
       </section>
 
       {/* Production stages */}
-      <section style={{ padding: "5rem 1.5rem", background: "#f5f5f5" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#f0ebe3" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
-          <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Производство</p>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.5rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
+          <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Производство</p>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.5rem)", fontWeight: 800, color: "#1c1917", marginBottom: "3rem", letterSpacing: "-0.02em" }}>
             Этапы изготовления
           </h2>
 
@@ -161,9 +161,9 @@ export default function TsehPage() {
               <div
                 key={s.num}
                 style={{
-                  background: "#f0f0f0",
+                  background: "#e8e2d9",
                   borderRadius: "14px",
-                  border: "1px solid #e0e0e0",
+                  border: "1px solid #d4cec5",
                   padding: "1.75rem",
                 }}
               >
@@ -172,21 +172,21 @@ export default function TsehPage() {
                     width: "36px",
                     height: "36px",
                     borderRadius: "8px",
-                    background: "rgba(212,59,50,0.08)",
-                    border: "1px solid rgba(212,59,50,0.3)",
+                    background: "rgba(181,114,74,0.07)",
+                    border: "1px solid rgba(181,114,74,0.25)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
                     fontSize: "12px",
                     fontWeight: 800,
-                    color: "#d43b32",
+                    color: "#b5724a",
                     marginBottom: "1rem",
                   }}
                 >
                   {s.num}
                 </div>
-                <h3 style={{ fontSize: "15px", fontWeight: 700, color: "#1a1a1a", marginBottom: "0.5rem" }}>{s.title}</h3>
-                <p style={{ fontSize: "13px", color: "#6b6b6b", lineHeight: 1.7 }}>{s.desc}</p>
+                <h3 style={{ fontSize: "15px", fontWeight: 700, color: "#1c1917", marginBottom: "0.5rem" }}>{s.title}</h3>
+                <p style={{ fontSize: "13px", color: "#7a7068", lineHeight: 1.7 }}>{s.desc}</p>
               </div>
             ))}
           </div>
@@ -194,10 +194,10 @@ export default function TsehPage() {
       </section>
 
       {/* Equipment */}
-      <section style={{ padding: "5rem 1.5rem", background: "#ffffff" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#faf8f5" }}>
         <div style={{ maxWidth: "900px", margin: "0 auto" }}>
-          <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Оборудование</p>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.25rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "2.5rem", letterSpacing: "-0.02em" }}>
+          <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Оборудование</p>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.25rem)", fontWeight: 800, color: "#1c1917", marginBottom: "2.5rem", letterSpacing: "-0.02em" }}>
             Современное оборудование
           </h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1.25rem" }}>
@@ -205,15 +205,15 @@ export default function TsehPage() {
               <div
                 key={eq.name}
                 style={{
-                  background: "#f0f0f0",
+                  background: "#e8e2d9",
                   borderRadius: "12px",
-                  border: "1px solid #e0e0e0",
+                  border: "1px solid #d4cec5",
                   padding: "1.5rem",
                 }}
               >
                 <div style={{ fontSize: "2rem", marginBottom: "0.75rem" }}>{eq.icon}</div>
-                <div style={{ fontSize: "14px", fontWeight: 700, color: "#1a1a1a", marginBottom: "0.4rem" }}>{eq.name}</div>
-                <div style={{ fontSize: "12px", color: "#6b6b6b" }}>{eq.desc}</div>
+                <div style={{ fontSize: "14px", fontWeight: 700, color: "#1c1917", marginBottom: "0.4rem" }}>{eq.name}</div>
+                <div style={{ fontSize: "12px", color: "#7a7068" }}>{eq.desc}</div>
               </div>
             ))}
           </div>
@@ -221,12 +221,12 @@ export default function TsehPage() {
       </section>
 
       {/* CTA */}
-      <section style={{ padding: "5rem 1.5rem", background: "#f5f5f5", textAlign: "center" }}>
+      <section style={{ padding: "5rem 1.5rem", background: "#f0ebe3", textAlign: "center" }}>
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#1a1a1a", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
+          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 800, color: "#1c1917", marginBottom: "1rem", letterSpacing: "-0.02em" }}>
             Хотите посетить наш цех?
           </h2>
-          <p style={{ fontSize: "15px", color: "#6b6b6b", lineHeight: 1.7, marginBottom: "2rem" }}>
+          <p style={{ fontSize: "15px", color: "#7a7068", lineHeight: 1.7, marginBottom: "2rem" }}>
             Мы открыты для клиентов — можно приехать и посмотреть производство вживую. Запишитесь в WhatsApp.
           </p>
           <a
@@ -237,8 +237,8 @@ export default function TsehPage() {
               display: "inline-flex",
               alignItems: "center",
               gap: "8px",
-              background: "#d43b32",
-              color: "#ffffff",
+              background: "#b5724a",
+              color: "#faf8f5",
               padding: "16px 36px",
               borderRadius: "10px",
               fontWeight: 700,

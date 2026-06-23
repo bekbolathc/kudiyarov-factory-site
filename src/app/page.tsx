@@ -102,7 +102,7 @@ export default function HomePage() {
             width: "600px",
             height: "600px",
             borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(212,59,50,0.05) 0%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(181,114,74,0.05) 0%, transparent 70%)",
             pointerEvents: "none",
           }}
         />
@@ -127,15 +127,15 @@ export default function HomePage() {
                 display: "inline-flex",
                 alignItems: "center",
                 gap: "8px",
-                background: "rgba(212,59,50,0.08)",
-                border: "1px solid rgba(212,59,50,0.3)",
+                background: "rgba(181,114,74,0.07)",
+                border: "1px solid rgba(181,114,74,0.25)",
                 borderRadius: "100px",
                 padding: "6px 16px",
                 marginBottom: "2rem",
               }}
             >
-              <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#d43b32", display: "inline-block" }} />
-              <span style={{ fontSize: "13px", fontWeight: 600, color: "#d43b32", letterSpacing: "0.05em" }}>
+              <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#b5724a", display: "inline-block" }} />
+              <span style={{ fontSize: "13px", fontWeight: 600, color: "#b5724a", letterSpacing: "0.05em" }}>
                 Собственное производство · Алматы
               </span>
             </div>
@@ -143,17 +143,18 @@ export default function HomePage() {
             <h1
               style={{
                 fontSize: "clamp(2.5rem, 6vw, 5rem)",
-                fontWeight: 800,
-                lineHeight: 1.05,
-                letterSpacing: "-0.02em",
+                fontWeight: 500,
+                lineHeight: 1.1,
+                letterSpacing: "-0.01em",
                 marginBottom: "1.5rem",
-                color: "#1a1a1a",
+                color: "#1c1917",
+                fontFamily: "'Cormorant Garamond', Georgia, serif",
               }}
             >
               Диваны и кровати{" "}
               <span
                 style={{
-                  background: "linear-gradient(135deg, #d43b32, #e85a50)",
+                  background: "linear-gradient(135deg, #b5724a, #c9865f)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -167,7 +168,7 @@ export default function HomePage() {
             <p
               style={{
                 fontSize: "clamp(1rem, 2vw, 1.2rem)",
-                color: "#6b6b6b",
+                color: "#7a7068",
                 lineHeight: 1.7,
                 marginBottom: "2.5rem",
                 maxWidth: "580px",
@@ -182,8 +183,8 @@ export default function HomePage() {
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
-                  background: "#d43b32",
-                  color: "#ffffff",
+                  background: "#b5724a",
+                  color: "#faf8f5",
                   padding: "16px 32px",
                   borderRadius: "10px",
                   fontSize: "16px",
@@ -200,13 +201,13 @@ export default function HomePage() {
                 href="/portfolio"
                 style={{
                   background: "transparent",
-                  color: "#1a1a1a",
+                  color: "#1c1917",
                   padding: "16px 32px",
                   borderRadius: "10px",
                   fontSize: "16px",
                   fontWeight: 600,
                   textDecoration: "none",
-                  border: "1px solid #e0e0e0",
+                  border: "1px solid #d4cec5",
                   display: "inline-flex",
                   alignItems: "center",
                   gap: "8px",
@@ -224,8 +225,8 @@ export default function HomePage() {
                 { value: "14–21 д", label: "Срок изготовления" },
               ].map(({ value, label }) => (
                 <div key={label}>
-                  <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "#d43b32" }}>{value}</div>
-                  <div style={{ fontSize: "12px", color: "#6b6b6b", marginTop: "2px" }}>{label}</div>
+                  <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "#b5724a" }}>{value}</div>
+                  <div style={{ fontSize: "12px", color: "#7a7068", marginTop: "2px" }}>{label}</div>
                 </div>
               ))}
             </div>
@@ -234,13 +235,13 @@ export default function HomePage() {
       </section>
 
       {/* PRODUCTS */}
-      <section style={{ padding: "6rem 1.5rem", background: "#ffffff" }}>
+      <section style={{ padding: "6rem 1.5rem", background: "#faf8f5" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
           <div style={{ marginBottom: "3.5rem" }}>
-            <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
+            <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
               Каталог
             </p>
-            <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 3rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1a1a1a" }}>
+            <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 3rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1c1917" }}>
               Наши продукты
             </h2>
           </div>
@@ -251,21 +252,21 @@ export default function HomePage() {
                 key={p.href}
                 href={p.href}
                 style={{
-                  background: "#f0f0f0",
+                  background: "#e8e2d9",
                   borderRadius: "16px",
-                  border: "1px solid #e0e0e0",
+                  border: "1px solid #d4cec5",
                   padding: "2rem",
                   textDecoration: "none",
                   display: "block",
                 }}
               >
                 <div style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>{p.emoji}</div>
-                <h3 style={{ fontSize: "1.5rem", fontWeight: 800, color: "#1a1a1a", marginBottom: "0.25rem" }}>{p.title}</h3>
-                <p style={{ fontSize: "13px", color: "#d43b32", fontWeight: 600, marginBottom: "0.75rem" }}>{p.subtitle}</p>
-                <p style={{ fontSize: "14px", color: "#6b6b6b", lineHeight: 1.6, marginBottom: "1.5rem" }}>{p.desc}</p>
+                <h3 style={{ fontSize: "1.5rem", fontWeight: 800, color: "#1c1917", marginBottom: "0.25rem" }}>{p.title}</h3>
+                <p style={{ fontSize: "13px", color: "#b5724a", fontWeight: 600, marginBottom: "0.75rem" }}>{p.subtitle}</p>
+                <p style={{ fontSize: "14px", color: "#7a7068", lineHeight: 1.6, marginBottom: "1.5rem" }}>{p.desc}</p>
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <span style={{ fontSize: "1.1rem", fontWeight: 700, color: "#d43b32" }}>{p.price}</span>
-                  <span style={{ fontSize: "13px", color: "#6b6b6b" }}>Смотреть &rarr;</span>
+                  <span style={{ fontSize: "1.1rem", fontWeight: 700, color: "#b5724a" }}>{p.price}</span>
+                  <span style={{ fontSize: "13px", color: "#7a7068" }}>Смотреть &rarr;</span>
                 </div>
               </Link>
             ))}
@@ -274,11 +275,11 @@ export default function HomePage() {
       </section>
 
       {/* HOW WE WORK */}
-      <section style={{ padding: "6rem 1.5rem", background: "#f5f5f5" }}>
+      <section style={{ padding: "6rem 1.5rem", background: "#f0ebe3" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
           <div style={{ marginBottom: "3.5rem" }}>
-            <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Процесс</p>
-            <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 3rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1a1a1a" }}>
+            <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Процесс</p>
+            <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 3rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1c1917" }}>
               Как мы работаем
             </h2>
           </div>
@@ -291,21 +292,21 @@ export default function HomePage() {
                     width: "40px",
                     height: "40px",
                     borderRadius: "10px",
-                    background: "rgba(212,59,50,0.08)",
-                    border: "1px solid rgba(212,59,50,0.3)",
+                    background: "rgba(181,114,74,0.07)",
+                    border: "1px solid rgba(181,114,74,0.25)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
                     fontSize: "13px",
                     fontWeight: 800,
-                    color: "#d43b32",
+                    color: "#b5724a",
                     marginBottom: "1.25rem",
                   }}
                 >
                   {s.num}
                 </div>
-                <h3 style={{ fontSize: "1.1rem", fontWeight: 700, color: "#1a1a1a", marginBottom: "0.5rem" }}>{s.title}</h3>
-                <p style={{ fontSize: "14px", color: "#6b6b6b", lineHeight: 1.7 }}>{s.desc}</p>
+                <h3 style={{ fontSize: "1.1rem", fontWeight: 700, color: "#1c1917", marginBottom: "0.5rem" }}>{s.title}</h3>
+                <p style={{ fontSize: "14px", color: "#7a7068", lineHeight: 1.7 }}>{s.desc}</p>
               </div>
             ))}
           </div>
@@ -313,7 +314,7 @@ export default function HomePage() {
       </section>
 
       {/* WHY US */}
-      <section style={{ padding: "6rem 1.5rem", background: "#ffffff" }}>
+      <section style={{ padding: "6rem 1.5rem", background: "#faf8f5" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
           <div
             style={{
@@ -324,11 +325,11 @@ export default function HomePage() {
             }}
           >
             <div>
-              <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Наши преимущества</p>
-              <h2 style={{ fontSize: "clamp(1.75rem, 3.5vw, 2.75rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1a1a1a", marginBottom: "1.5rem" }}>
+              <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Наши преимущества</p>
+              <h2 style={{ fontSize: "clamp(1.75rem, 3.5vw, 2.75rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1c1917", marginBottom: "1.5rem" }}>
                 Почему выбирают Kudiyarov Factory
               </h2>
-              <p style={{ fontSize: "15px", color: "#6b6b6b", lineHeight: 1.7, marginBottom: "2rem" }}>
+              <p style={{ fontSize: "15px", color: "#7a7068", lineHeight: 1.7, marginBottom: "2rem" }}>
                 Мы не магазин-посредник. Мы сами производим мебель в собственном цехе — это означает контроль качества на каждом этапе и честную цену без наценки перекупщика.
               </p>
               <a
@@ -339,8 +340,8 @@ export default function HomePage() {
                   display: "inline-flex",
                   alignItems: "center",
                   gap: "8px",
-                  background: "#d43b32",
-                  color: "#ffffff",
+                  background: "#b5724a",
+                  color: "#faf8f5",
                   padding: "14px 28px",
                   borderRadius: "10px",
                   fontWeight: 700,
@@ -364,15 +365,15 @@ export default function HomePage() {
                 <div
                   key={f.title}
                   style={{
-                    background: "#f0f0f0",
+                    background: "#e8e2d9",
                     borderRadius: "12px",
-                    border: "1px solid #e0e0e0",
+                    border: "1px solid #d4cec5",
                     padding: "1.25rem",
                   }}
                 >
                   <div style={{ fontSize: "1.5rem", marginBottom: "0.5rem" }}>{f.icon}</div>
-                  <div style={{ fontSize: "13px", fontWeight: 700, color: "#1a1a1a", marginBottom: "0.25rem" }}>{f.title}</div>
-                  <div style={{ fontSize: "12px", color: "#6b6b6b", lineHeight: 1.5 }}>{f.desc}</div>
+                  <div style={{ fontSize: "13px", fontWeight: 700, color: "#1c1917", marginBottom: "0.25rem" }}>{f.title}</div>
+                  <div style={{ fontSize: "12px", color: "#7a7068", lineHeight: 1.5 }}>{f.desc}</div>
                 </div>
               ))}
             </div>
@@ -381,12 +382,12 @@ export default function HomePage() {
       </section>
 
       {/* REVIEWS */}
-      <section style={{ padding: "6rem 1.5rem", background: "#f5f5f5" }}>
+      <section style={{ padding: "6rem 1.5rem", background: "#f0ebe3" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: "3rem", flexWrap: "wrap", gap: "1rem" }}>
             <div>
-              <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Отзывы</p>
-              <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 3rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1a1a1a" }}>
+              <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Отзывы</p>
+              <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 3rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1c1917" }}>
                 Что говорят клиенты
               </h2>
             </div>
@@ -394,7 +395,7 @@ export default function HomePage() {
               href="https://2gis.kz/almaty/firm/70000001081095857/tab/reviews"
               target="_blank"
               rel="noopener noreferrer"
-              style={{ fontSize: "14px", color: "#d43b32", textDecoration: "none", fontWeight: 600 }}
+              style={{ fontSize: "14px", color: "#b5724a", textDecoration: "none", fontWeight: 600 }}
             >
               Все отзывы на 2GIS &rarr;
             </a>
@@ -405,21 +406,21 @@ export default function HomePage() {
               <div
                 key={r.name}
                 style={{
-                  background: "#f0f0f0",
+                  background: "#e8e2d9",
                   borderRadius: "14px",
-                  border: "1px solid #e0e0e0",
+                  border: "1px solid #d4cec5",
                   padding: "1.5rem",
                 }}
               >
-                <div style={{ color: "#d43b32", fontSize: "1rem", marginBottom: "0.75rem", letterSpacing: "2px" }}>
+                <div style={{ color: "#b5724a", fontSize: "1rem", marginBottom: "0.75rem", letterSpacing: "2px" }}>
                   {"★".repeat(r.rating)}
                 </div>
-                <p style={{ fontSize: "14px", color: "#1a1a1a", lineHeight: 1.7, marginBottom: "1rem" }}>
+                <p style={{ fontSize: "14px", color: "#1c1917", lineHeight: 1.7, marginBottom: "1rem" }}>
                   &ldquo;{r.text}&rdquo;
                 </p>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                  <span style={{ fontSize: "13px", fontWeight: 600, color: "#6b6b6b" }}>{r.name}</span>
-                  <span style={{ fontSize: "12px", color: "#b0b0b0" }}>{r.date}</span>
+                  <span style={{ fontSize: "13px", fontWeight: 600, color: "#7a7068" }}>{r.name}</span>
+                  <span style={{ fontSize: "12px", color: "#a09890" }}>{r.date}</span>
                 </div>
               </div>
             ))}
@@ -433,27 +434,27 @@ export default function HomePage() {
               justifyContent: "center",
               gap: "1rem",
               padding: "1.5rem",
-              background: "#f0f0f0",
+              background: "#e8e2d9",
               borderRadius: "14px",
-              border: "1px solid rgba(212,59,50,0.15)",
+              border: "1px solid rgba(181,114,74,0.12)",
               flexWrap: "wrap",
             }}
           >
-            <div style={{ fontSize: "2.5rem", fontWeight: 800, color: "#d43b32" }}>4.8</div>
+            <div style={{ fontSize: "2.5rem", fontWeight: 800, color: "#b5724a" }}>4.8</div>
             <div>
-              <div style={{ color: "#d43b32", fontSize: "1.2rem", letterSpacing: "3px" }}>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-              <div style={{ fontSize: "13px", color: "#6b6b6b" }}>109 оценок на 2GIS</div>
+              <div style={{ color: "#b5724a", fontSize: "1.2rem", letterSpacing: "3px" }}>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <div style={{ fontSize: "13px", color: "#7a7068" }}>109 оценок на 2GIS</div>
             </div>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section style={{ padding: "6rem 1.5rem", background: "#ffffff" }}>
+      <section style={{ padding: "6rem 1.5rem", background: "#faf8f5" }}>
         <div style={{ maxWidth: "800px", margin: "0 auto" }}>
           <div style={{ marginBottom: "3rem", textAlign: "center" }}>
-            <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>FAQ</p>
-            <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.75rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1a1a1a" }}>
+            <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>FAQ</p>
+            <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.75rem)", fontWeight: 800, letterSpacing: "-0.02em", color: "#1c1917" }}>
               Частые вопросы
             </h2>
           </div>
@@ -463,14 +464,14 @@ export default function HomePage() {
               <div
                 key={f.q}
                 style={{
-                  background: "#f0f0f0",
+                  background: "#e8e2d9",
                   borderRadius: "12px",
-                  border: "1px solid #e0e0e0",
+                  border: "1px solid #d4cec5",
                   padding: "1.5rem",
                 }}
               >
-                <h3 style={{ fontSize: "15px", fontWeight: 700, color: "#1a1a1a", marginBottom: "0.75rem" }}>{f.q}</h3>
-                <p style={{ fontSize: "14px", color: "#6b6b6b", lineHeight: 1.7 }}>{f.a}</p>
+                <h3 style={{ fontSize: "15px", fontWeight: 700, color: "#1c1917", marginBottom: "0.75rem" }}>{f.q}</h3>
+                <p style={{ fontSize: "14px", color: "#7a7068", lineHeight: 1.7 }}>{f.a}</p>
               </div>
             ))}
           </div>
@@ -481,13 +482,13 @@ export default function HomePage() {
       <section
         style={{
           padding: "6rem 1.5rem",
-          background: "linear-gradient(135deg, #f0f0f0 0%, #ffffff 100%)",
-          borderTop: "1px solid #e0e0e0",
-          borderBottom: "1px solid #e0e0e0",
+          background: "linear-gradient(135deg, #e8e2d9 0%, #faf8f5 100%)",
+          borderTop: "1px solid #d4cec5",
+          borderBottom: "1px solid #d4cec5",
         }}
       >
         <div style={{ maxWidth: "700px", margin: "0 auto", textAlign: "center" }}>
-          <p style={{ fontSize: "13px", fontWeight: 700, color: "#d43b32", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "1rem" }}>
+          <p style={{ fontSize: "13px", fontWeight: 700, color: "#b5724a", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "1rem" }}>
             Готовы к заказу?
           </p>
           <h2
@@ -495,13 +496,13 @@ export default function HomePage() {
               fontSize: "clamp(1.75rem, 4vw, 3rem)",
               fontWeight: 800,
               letterSpacing: "-0.02em",
-              color: "#1a1a1a",
+              color: "#1c1917",
               marginBottom: "1.25rem",
             }}
           >
             Получите прайс за 5 минут
           </h2>
-          <p style={{ fontSize: "16px", color: "#6b6b6b", lineHeight: 1.7, marginBottom: "2.5rem" }}>
+          <p style={{ fontSize: "16px", color: "#7a7068", lineHeight: 1.7, marginBottom: "2.5rem" }}>
             Напишите нам в WhatsApp — бесплатно рассчитаем стоимость вашей мебели, подберём материал и срок изготовления.
           </p>
           <a
@@ -512,8 +513,8 @@ export default function HomePage() {
               display: "inline-flex",
               alignItems: "center",
               gap: "10px",
-              background: "#d43b32",
-              color: "#ffffff",
+              background: "#b5724a",
+              color: "#faf8f5",
               padding: "18px 40px",
               borderRadius: "12px",
               fontSize: "17px",
@@ -523,7 +524,7 @@ export default function HomePage() {
           >
             Написать в WhatsApp
           </a>
-          <p style={{ fontSize: "13px", color: "#b0b0b0", marginTop: "1rem" }}>
+          <p style={{ fontSize: "13px", color: "#a09890", marginTop: "1rem" }}>
             Или приходите в шоурум: ЖК O&apos;NER, просп. Абая 165/2, Алматы
           </p>
         </div>
