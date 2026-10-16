@@ -42,11 +42,11 @@ export default function Footer() {
               <span style={{ fontSize: "15px", fontWeight: 700, color: "#1c1917" }}>KUDIYAROV FACTORY</span>
             </div>
             <p style={{ fontSize: "14px", color: "#7a7068", lineHeight: 1.7, maxWidth: "240px" }}>
-              Производим диваны, кровати и матрасы под заказ в Алматы. Собственный цех.
+              6 лет производим мебель в Алматы. Собственный цех 1000 м², 30 мастеров. Без ДСП и МДФ.
             </p>
             <div style={{ display: "flex", gap: "12px", marginTop: "1.25rem" }}>
               <a
-                href="https://www.instagram.com/kudiyarov.mebel"
+                href="https://www.instagram.com/kudiyarovfactory/"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -157,7 +157,7 @@ export default function Footer() {
               просп. Абая, 165/2, блок 12
             </p>
             <p style={{ fontSize: "14px", color: "#7a7068", marginBottom: "0.5rem" }}>ЖК O'NER, 1 этаж, Алматы</p>
-            <p style={{ fontSize: "14px", color: "#7a7068", marginBottom: "0.5rem" }}>Пн–Вс: 10:00–20:00</p>
+            <p style={{ fontSize: "14px", color: "#7a7068", marginBottom: "0.5rem" }}>Пн–Вс: 10:00–18:30</p>
             <a
               href="https://wa.me/77470930000"
               target="_blank"
@@ -193,10 +193,14 @@ export default function Footer() {
             textAlign: "center",
           }}
         >
-          <div style={{ display: "flex", gap: "0.5rem", alignItems: "center" }}>
-            <span style={{ fontSize: "13px", color: "#7a7068" }}>⭐ 4.8/5</span>
+          <div style={{ display: "flex", gap: "0.5rem", alignItems: "center", flexWrap: "wrap", justifyContent: "center" }}>
+            <span style={{ fontSize: "13px", color: "#7a7068" }}>⭐ 5.0/5</span>
             <span style={{ fontSize: "13px", color: "#a09890" }}>·</span>
-            <span style={{ fontSize: "13px", color: "#7a7068" }}>109 оценок на 2GIS</span>
+            <span style={{ fontSize: "13px", color: "#7a7068" }}>126 отзывов на 2GIS</span>
+            <span style={{ fontSize: "13px", color: "#a09890" }}>·</span>
+            <span style={{ fontSize: "13px", color: "#7a7068" }}>195 000 подписчиков в Instagram</span>
+            <span style={{ fontSize: "13px", color: "#a09890" }}>·</span>
+            <span style={{ fontSize: "13px", color: "#7a7068" }}>6 лет на рынке · 5000+ клиентов</span>
           </div>
           <p style={{ fontSize: "12px", color: "#a09890" }}>
             © {year} Kudiyarov Factory. Производство мебели на заказ, Алматы, Казахстан.

@@ -71,7 +71,7 @@ export default function KontaktyPage() {
                   title: "Режим работы",
                   lines: [
                     "Понедельник — Воскресенье",
-                    "10:00 — 20:00",
+                    "10:00 — 18:30",
                     "Без выходных",
                   ],
                 },
@@ -84,8 +84,8 @@ export default function KontaktyPage() {
                 {
                   icon: "📸",
                   title: "Instagram",
-                  lines: ["@kudiyarov.mebel"],
-                  link: "https://www.instagram.com/kudiyarov.mebel",
+                  lines: ["@kudiyarovfactory · 195 000 подписчиков"],
+                  link: "https://www.instagram.com/kudiyarovfactory/",
                 },
               ].map((item) => (
                 <div
@@ -200,10 +200,10 @@ export default function KontaktyPage() {
                   gap: "1rem",
                 }}
               >
-                <div style={{ fontSize: "2rem", fontWeight: 800, color: "#b5724a" }}>4.8</div>
+                <div style={{ fontSize: "2rem", fontWeight: 800, color: "#b5724a" }}>5.0</div>
                 <div>
                   <div style={{ color: "#b5724a", fontSize: "1rem", letterSpacing: "2px" }}>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                  <div style={{ fontSize: "12px", color: "#7a7068" }}>109 оценок на 2GIS</div>
+                  <div style={{ fontSize: "12px", color: "#7a7068" }}>126 отзывов на 2GIS</div>
                 </div>
                 <a
                   href="https://2gis.kz/almaty/firm/70000001081095857/tab/reviews"

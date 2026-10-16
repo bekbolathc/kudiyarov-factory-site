@@ -219,10 +219,10 @@ export default function HomePage() {
 
             <div style={{ display: "flex", gap: "2rem", flexWrap: "wrap" }}>
               {[
-                { value: "4.8/5", label: "Рейтинг на 2GIS" },
-                { value: "109+", label: "Оценок клиентов" },
-                { value: "3 года", label: "Гарантия" },
-                { value: "14–21 д", label: "Срок изготовления" },
+                { value: "5 000+", label: "Довольных клиентов" },
+                { value: "6 лет", label: "На рынке" },
+                { value: "1000 м²", label: "Площадь цеха" },
+                { value: "30", label: "Мастеров в команде" },
               ].map(({ value, label }) => (
                 <div key={label}>
                   <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "#b5724a" }}>{value}</div>
@@ -355,12 +355,12 @@ export default function HomePage() {
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem" }}>
               {[
-                { icon: "🏭", title: "Собственный цех", desc: "Производим сами — контролируем каждый этап" },
-                { icon: "⭐", title: "Рейтинг 4.8/5", desc: "109 оценок на 2GIS от реальных покупателей" },
+                { icon: "🏭", title: "Собственный цех 1000 м²", desc: "30 мастеров, полный цикл производства под одной крышей" },
+                { icon: "⭐", title: "Рейтинг 5.0 на 2GIS", desc: "126 отзывов от реальных покупателей" },
                 { icon: "🛡️", title: "Гарантия 3 года", desc: "На всю продукцию собственного производства" },
-                { icon: "🚚", title: "Доставка бесплатно", desc: "По Алматы. В Астану и другие города — по договорённости" },
-                { icon: "📐", title: "Любые размеры", desc: "Изготовим по вашим точным замерам" },
-                { icon: "🎨", title: "Выбор тканей", desc: "Более 100 цветов и фактур материалов" },
+                { icon: "🌲", title: "Без ДСП и МДФ", desc: "Только натуральное дерево и берёзовая фанера — без OSB и ДСП" },
+                { icon: "📐", title: "Любые размеры", desc: "Изготовим по вашим точным замерам и эскизам" },
+                { icon: "🎨", title: "Ткани комфорт и премиум", desc: "Китай, Турция, Европа — более 100 цветов и фактур" },
               ].map((f) => (
                 <div
                   key={f.title}
@@ -440,11 +440,19 @@ export default function HomePage() {
               flexWrap: "wrap",
             }}
           >
-            <div style={{ fontSize: "2.5rem", fontWeight: 800, color: "#b5724a" }}>4.8</div>
+            <div style={{ fontSize: "2.5rem", fontWeight: 800, color: "#b5724a" }}>5.0</div>
             <div>
               <div style={{ color: "#b5724a", fontSize: "1.2rem", letterSpacing: "3px" }}>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-              <div style={{ fontSize: "13px", color: "#7a7068" }}>109 оценок на 2GIS</div>
+              <div style={{ fontSize: "13px", color: "#7a7068" }}>126 отзывов на 2GIS</div>
             </div>
+            <a
+              href="https://2gis.kz/almaty/firm/70000001081095857/tab/reviews"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ marginLeft: "auto", fontSize: "13px", color: "#b5724a", textDecoration: "none", fontWeight: 600 }}
+            >
+              Читать все &rarr;
+            </a>
           </div>
         </div>
       </section>
@@ -525,8 +533,28 @@ export default function HomePage() {
             Написать в WhatsApp
           </a>
           <p style={{ fontSize: "13px", color: "#a09890", marginTop: "1rem" }}>
-            Или приходите в шоурум: ЖК O&apos;NER, просп. Абая 165/2, Алматы
+            Или приходите в шоурум: ЖК O&apos;NER, просп. Абая 165/2, Алматы · Пн–Вс 10:00–18:30
           </p>
+          <div style={{ display: "flex", justifyContent: "center", gap: "2rem", marginTop: "2rem", flexWrap: "wrap" }}>
+            <a
+              href="https://www.instagram.com/kudiyarovfactory/"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ display: "flex", alignItems: "center", gap: "8px", fontSize: "14px", color: "#7a7068", textDecoration: "none", fontWeight: 500 }}
+            >
+              <span style={{ fontSize: "18px" }}>📸</span>
+              <span>195 000 подписчиков в Instagram</span>
+            </a>
+            <a
+              href="https://2gis.kz/almaty/firm/70000001081095857"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ display: "flex", alignItems: "center", gap: "8px", fontSize: "14px", color: "#7a7068", textDecoration: "none", fontWeight: 500 }}
+            >
+              <span style={{ fontSize: "18px" }}>⭐</span>
+              <span>5.0 · 126 отзывов на 2GIS</span>
+            </a>
+          </div>
         </div>
       </section>
 
